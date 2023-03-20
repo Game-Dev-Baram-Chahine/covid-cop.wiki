@@ -14,7 +14,9 @@
 
 המשחק מיועד וטלפון נייד
 
-תמונה להמחשה בלבד:
+תמונה להמחשה בלבד: נוכל לראות מי לובש מסכה ומי לא
+
+
 ![](https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/Covid-Cop-Play.gif)
 
 ---
