@@ -1,1 +1,1 @@
-## Covid Cop, A corona virus game
+### Authors: Ibrahim Chahine, Dor Baram
