@@ -15,7 +15,7 @@
 המשחק מיועד וטלפון נייד
 
 תמונה להמחשה בלבד:
-
+![](https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/Covid-Cop-Play.gif)
 
 ---
 
