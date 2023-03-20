@@ -17,7 +17,8 @@
 תמונה להמחשה בלבד: נוכל לראות מי לובש מסכה ומי לא
 
 
-![](https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/Covid-Cop-Play.gif =250x250)
+![]()
+<img src="https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/Covid-Cop-Play.gif" width="100" height="100">
 
 ---
 
