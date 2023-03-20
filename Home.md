@@ -18,7 +18,7 @@
 
 
 ![]()
-<img src="https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/Covid-Cop-Play.gif" width="100" height="100">
+<img src="https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/Covid-Cop-Play.gif" width="300" height="700">
 
 ---
 
