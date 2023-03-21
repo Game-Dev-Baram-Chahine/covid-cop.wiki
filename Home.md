@@ -115,8 +115,9 @@ TODO - PIC
 התוצאות תלויות כישרון ולא מזל כי זה בעצם יכולת השחקן לירות מסכות, היכולת הזאת מתפתחת בכל שלב.
 * האם המשחק יהיה "סכום אפס", שיתופי, או מורכב?
 המשחק יהיה מורכב כי התוצאות שהשחקן מביא יקבעו את הניצחון והדירוג שלו.
+<img src="https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/Covid-Cop-Play%20(1).png" width="200" height="600">
 ---
-<img src="https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/Covid-Cop-Play%20(1).png" width="100" height="400">
+
 
 ## סקר שוק
 
