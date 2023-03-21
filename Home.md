@@ -116,7 +116,7 @@ TODO - PIC
 התוצאות תלויות כישרון ולא מזל כי זה בעצם יכולת השחקן לירות מסכות, היכולת הזאת מתפתחת בכל שלב.
 * האם המשחק יהיה "סכום אפס", שיתופי, או מורכב?
 המשחק יהיה מורכב כי התוצאות שהשחקן מביא יקבעו את הניצחון והדירוג שלו.
-<img src="https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/Covid-Cop-Play%20(1).png" width="200" height="600">
+<img src="https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/Covid-Cop-Play-DONE.png" width="200" height="600">
 ---
 
 
@@ -133,7 +133,7 @@ TODO - PIC
 משחק בשם COVID-COP
 משחק שבו שחקן יורה את וירוס הקורונה
 https://gx.games/games/hpcigv/covid-cop/ 
-<img src="https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/Covid-Cop-Play%20(1).png" width="300" height="700">
+<img src="https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/first.png" width="300" height="700">
 
 ההבדל בין המשחק הזה לשלנו הוא שפה השחקן יורה וירוסים ואצלנו יורה מסכות
 
