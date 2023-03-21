@@ -132,6 +132,21 @@ TODO - PIC
 
 * שימו קישור וצילום-מסך להמחשה.
 * הסבירו מה תעשו כדי שהמשחק שלכם יהיה שונה/מקורי/מיוחד/טוב יותר מהמתחרים?  מדוע שחקנים יעדיפו דווקא את המשחק שלכם?
+משחק בשם COVID-COP
+משחק שבו שחקן יורה א וירוס הקורונה
+https://gx.games/games/hpcigv/covid-cop/ 
+<img src="https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/first.png" width="300" height="700">
+ההבדל בין המשחק הזה לשלנו הוא שפה השחקן יורה וירוסים ואצלנו יורה מסכות
+
+עוד משחק שבו שחקן יורה א וירוס הקורונה
+https://store.steampowered.com/app/1924270/Shooting_Covid/
+<img src="https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/second.png" width="300" height="700">
+ההבדל בין המשחק הזה לשלנו הוא שפה השחקן יורה וירוסים ואצלנו יורה מסכות
+
+עוד משחק שבו שחקן יורה א וירוס הקורונה
+https://store.steampowered.com/app/1316570/Operation_Covid19/
+<img src="https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/third.png" width="300" height="700">
+ההבדל בין המשחק הזה לשלנו הוא שפה השחקן יורה וירוסים ואצלנו hורה מסכות
 
 מבין הרכיבים הרשמיים, 
 איזה רכיב (או רכיבים) ידגיש ביותר את הייחוד והמקוריות של המשחק שלכם, לעומת משחקים דומים הקיימים בשוק?
