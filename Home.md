@@ -18,7 +18,7 @@
 
 
 ![]()
-<img src="https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/Screenshot%20from%202023-03-21%2012-25-16.png" width="100" height="400">
+<img src="https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/Covid-Cop-Play.gif" width="300" height="700">
 
 ---
 
@@ -38,7 +38,8 @@
 המשחק מיועד לשחקן יחיד.
 * מה יהיו דפוסי האינטראקציה בין השחקנים (שיתופי / תחרותי)?
 בעצם יד פה שחקן יחיד אבל הוא מתחרה באחרים, החלק התחרותי בא מהניקוד כי הניקוד יהיה ציבורי ומי שיש לו יותר ניקוד ידורג גובה יותר.
-<img src="https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/Covid-Cop-Play.gif" width="300" height="700">
+<img src="https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/Screenshot%20from%202023-03-21%2012-25-16.png" width="100" height="400">
+
 ### 2. יעדים
 
 * מה הם היעדים שהשחקן צריך להשיג כדי לנצח במשחק?
