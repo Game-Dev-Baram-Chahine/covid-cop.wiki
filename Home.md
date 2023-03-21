@@ -116,6 +116,7 @@ TODO - PIC
 * האם המשחק יהיה "סכום אפס", שיתופי, או מורכב?
 המשחק יהיה מורכב כי התוצאות שהשחקן מביא יקבעו את הניצחון והדירוג שלו.
 ---
+<img src="https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/Screenshot%20from%202023-03-21%2012-25-16.png" width="100" height="400">
 
 ## סקר שוק
 
@@ -130,7 +131,7 @@ TODO - PIC
 משחק בשם COVID-COP
 משחק שבו שחקן יורה את וירוס הקורונה
 https://gx.games/games/hpcigv/covid-cop/ 
-<img src="https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/first.png" width="300" height="700">
+<img src="https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/Covid-Cop-Play%20(1).png" width="300" height="700">
 
 ההבדל בין המשחק הזה לשלנו הוא שפה השחקן יורה וירוסים ואצלנו יורה מסכות
 
