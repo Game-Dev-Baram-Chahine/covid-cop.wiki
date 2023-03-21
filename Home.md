@@ -116,7 +116,7 @@ TODO - PIC
 * האם המשחק יהיה "סכום אפס", שיתופי, או מורכב?
 המשחק יהיה מורכב כי התוצאות שהשחקן מביא יקבעו את הניצחון והדירוג שלו.
 ---
-<img src="https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/Screenshot%20from%202023-03-21%2012-25-16.png" width="100" height="400">
+<img src="https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/Covid-Cop-Play%20(1).png" width="100" height="400">
 
 ## סקר שוק
 
