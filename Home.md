@@ -19,9 +19,7 @@
 
 ![]()
 
-<div style="text-align:center"><img src="https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/Covid-Cop-Play.gif" width="300" height="700"/></div>.
----
-
+<div style="text-align:center"><img src="https://github.com/Game-Dev-Baram-Chahine/covid-cop/blob/main/pics/Covid-Cop-Play.gif" width="300" height="700"/></div>
 
 ## רכיבים רשמיים
 
